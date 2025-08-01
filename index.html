@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sourav Sarkar | Digital Creator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        deepblue: '#0a192f',
+                        skyblue: '#57cbff',
+                        softwhite: '#f8f8f8',
+                    },
+                    animation: {
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .gradient-text {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(45deg, #57cbff, #3a7bd5);
+        }
+    </style>
+</head>
+<body class="bg-softwhite text-gray-800 dark:bg-deepblue dark:text-gray-200 transition-colors duration-300">
+    <!-- Floating Hire Me Button -->
+    <a href="#contact" class="fixed bottom-6 right-6 z-50 bg-skyblue hover:bg-blue-600 text-white font-bold py-3 px-6 rounded-full shadow-lg transform hover:scale-105 transition-all duration-300 flex items-center">
+        Hire Me <i class="fas fa-paper-plane ml-2"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-40 bg-white/80 dark:bg-deepblue/80 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold gradient-text">Sourav Sarkar</a>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-skyblue transition">Home</a>
+                    <a href="#about" class="hover:text-skyblue transition">About</a>
+                    <a href="#services" class="hover:text-skyblue transition">Services</a>
+                    <a href="#portfolio" class="hover:text-skyblue transition">Portfolio</a>
+                    <a href="#testimonials" class="hover:text-skyblue transition">Testimonials</a>
+                    <a href="#contact" class="hover:text-skyblue transition">Contact</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block"></i>
+                    </button>
+                    <button id="mobile-menu-button" class="md:hidden p-2">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-3">
+                    <a href="#home" class="hover:text-skyblue transition">Home</a>
+                    <a href="#about" class="hover:text-skyblue transition">About</a>
+                    <a href="#services" class="hover:text-skyblue transition">Services</a>
+                    <a href="#portfolio" class="hover:text-skyblue transition">Portfolio</a>
+                    <a href="#testimonials" class="hover:text-skyblue transition">Testimonials</a>
+                    <a href="#contact" class="hover:text-skyblue transition">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center">
+        <div class="container mx-auto px-6 py-20">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-12 md:mb-0">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6">Hi, I'm <span class="gradient-text">Sourav</span> — <span class="block">Young Creator with Big Dreams</span></h1>
+                    <p class="text-xl mb-8 text-gray-600 dark:text-gray-300">Video Editor, Script Writer, SEO Specialist & Digital Content Researcher</p>
+                    <div class="flex space-x-4">
+                        <a href="#contact" class="bg-skyblue hover:bg-blue-600 text-white font-bold py-3 px-6 rounded-lg transition transform hover:scale-105">Hire Me</a>
+                        <a href="#portfolio" class="border-2 border-skyblue text-skyblue hover:bg-skyblue hover:text-white font-bold py-3 px-6 rounded-lg transition transform hover:scale-105">View Work</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative w-64 h-64 md:w-80 md:h-80">
+                        <div class="absolute inset-0 bg-skyblue rounded-full opacity-20 animate-pulse"></div>
+                        <div class="absolute inset-4 bg-gradient-to-br from-skyblue to-blue-600 rounded-full flex items-center justify-center overflow-hidden shadow-xl">
+                            <i class="fas fa-user text-white text-8xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white dark:bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16">About <span class="gradient-text">Me</span></h2>
+            
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center">
+                    <div class="w-64 h-64 rounded-full bg-gradient-to-br from-skyblue to-blue-600 flex items-center justify-center shadow-xl">
+                        <i class="fas fa-user-graduate text-white text-7xl"></i>
+                    </div>
+                </div>
+                
+                <div class="md:w-2/3 md:pl-12">
+                    <h3 class="text-2xl font-semibold mb-4">16-Year-Old Digital Creator & Student</h3>
+                    <p class="mb-6 text-gray-600 dark:text-gray-300">
+                        I'm Sourav Sarkar, a passionate digital creator currently pursuing a diploma in Computer Science from Jadavpur University while completing my school education. Despite my young age, I've already worked on several freelance projects helping content creators elevate their videos through editing, SEO optimization, and compelling scripts.
+                    </p>
+                    <p class="mb-6 text-gray-600 dark:text-gray-300">
+                        My journey in digital content creation started as a hobby but quickly turned into a professional pursuit. I'm constantly learning new techniques and strategies to improve my skills and deliver exceptional results for my clients.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-gray-100 dark:bg-gray-800 p-4 rounded-lg">
+                            <h4 class="font-semibold text-skyblue mb-2">Education</h4>
+                            <p>Diploma in Computer Science</p>
+                            <p class="text-sm text-gray-500">Jadavpur University</p>
+                        </div>
+                        <div class="bg-gray-100 dark:bg-gray-800 p-4 rounded-lg">
+                            <h4 class="font-semibold text-skyblue mb-2">Experience</h4>
+                            <p>3-4 Freelance Projects</p>
+                            <p class="text-sm text-gray-500">Video Editing & SEO</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-4">My <span class="gradient-text">Services</span></h2>
+            <p class="text-center text-gray-600 dark:text-gray-300 mb-16 max-w-2xl mx-auto">I offer a comprehensive range of digital content creation services to help creators and businesses stand out on platforms like YouTube.</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-skyblue/10 text-skyblue rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-film text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Video Editing</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Professional editing for shorts and long-form content with smooth transitions, effects, and pacing that keeps viewers engaged.
+                    </p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-skyblue/10 text-skyblue rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-scroll text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Script Writing</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Research-based scripts with compelling storytelling techniques to make your content informative and entertaining.
+                    </p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-skyblue/10 text-skyblue rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-search-dollar text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">SEO Optimization</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Strategic optimization of titles, tags, and descriptions to maximize your video's visibility and reach on YouTube.
+                    </p>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-skyblue/10 text-skyblue rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-image text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Thumbnail/Banner Design</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Eye-catching thumbnails and channel art designed to increase click-through rates and brand recognition.
+                    </p>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-skyblue/10 text-skyblue rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-lightbulb text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Video Topic Research</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Data-driven research to identify trending topics and content ideas that resonate with your target audience.
+                    </p>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-skyblue/10 text-skyblue rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-project-diagram text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Content Strategy</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Comprehensive planning for video series or channels to ensure consistent growth and audience engagement.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-white dark:bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-4">My <span class="gradient-text">Portfolio</span></h2>
+            <p class="text-center text-gray-600 dark:text-gray-300 mb-16 max-w-2xl mx-auto">Here are some examples of my recent work. Each project showcases different aspects of my skills.</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Portfolio Item 1 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-500">
+                    <div class="h-64 bg-gradient-to-br from-blue-400 to-skyblue flex items-center justify-center">
+                        <i class="fas fa-video text-white text-6xl opacity-80 group-hover:opacity-100 transition-opacity duration-300"></i>
+                    </div>
+                    <div class="p-6 bg-white dark:bg-gray-800">
+                        <h3 class="text-xl font-semibold mb-2">YouTube Video Series</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Complete editing and SEO for a tech review channel, resulting in 20% increased view duration.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-skyblue/10 text-skyblue text-sm rounded-full">Editing</span>
+                            <span class="px-3 py-1 bg-skyblue/10 text-skyblue text-sm rounded-full">SEO</span>
+                            <span class="px-3 py-1 bg-skyblue/10 text-skyblue text-sm rounded-full">Thumbnails</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 2 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-500">
+                    <div class="h-64 bg-gradient-to-br from-purple-400 to-blue-500 flex items-center justify-center">
+                        <i class="fas fa-scroll text-white text-6xl opacity-80 group-hover:opacity-100 transition-opacity duration-300"></i>
+                    </div>
+                    <div class="p-6 bg-white dark:bg-gray-800">
+                        <h3 class="text-xl font-semibold mb-2">Educational Scripts</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Research-based script writing for a science education channel, improving audience retention.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-skyblue/10 text-skyblue text-sm rounded-full">Script Writing</span>
+                            <span class="px-3 py-1 bg-skyblue/10 text-skyblue text-sm rounded-full">Research</span>
+                            <span class="px-3 py-1 bg-skyblue/10 text-skyblue text-sm rounded-full">Storytelling</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 3 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-500">
+                    <div class="h-64 bg-gradient-to-br from-green-400 to-teal-500 flex items-center justify-center">
+                        <i class="fas fa-chart-line text-white text-6xl opacity-80 group-hover:opacity-100 transition-opacity duration-300"></i>
+                    </div>
+                    <div class="p-6 bg-white dark:bg-gray-800">
+                        <h3 class="text-xl font-semibold mb-2">SEO Optimization</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Channel-wide SEO overhaul resulting in 35% more impressions and higher click-through rates.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-skyblue/10 text-skyblue text-sm rounded-full">SEO</span>
+                            <span class="px-3 py-1 bg-skyblue/10 text-skyblue text-sm rounded-full">Analytics</span>
+                            <span class="px-3 py-1 bg-skyblue/10 text-skyblue text-sm rounded-full">Strategy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#contact" class="inline-block bg-skyblue hover:bg-blue-600 text-white font-bold py-3 px-8 rounded-lg transition transform hover:scale-105">
+                    Want to See More? Let's Talk
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16">What <span class="gradient-text">Clients Say</span></h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-full bg-skyblue flex items-center justify-center text-white font-bold text-xl">C</div>
+                        <div class="ml-4">
+                            <h4 class="font-semibold">Content Creator</h4>
+                            <p class="text-sm text-gray-500">Tech Niche</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-300 italic mb-4">
+                        "Sourav helped grow my channel with smart SEO strategies and creative video editing. His understanding of YouTube's algorithm is impressive for someone his age."
+                    </p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-full bg-skyblue flex items-center justify-center text-white font-bold text-xl">E</div>
+                        <div class="ml-4">
+                            <h4 class="font-semibold">Educational YouTuber</h4>
+                            <p class="text-sm text-gray-500">Science Channel</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-300 italic mb-4">
+                        "He's fast, creative, and really understands how the YouTube platform works — from idea to upload. The scripts he writes make complex topics accessible to our audience."
+                    </p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog/Updates Section -->
+    <section class="py-20 bg-white dark:bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-4">What I'm <span class="gradient-text">Learning</span></h2>
+            <p class="text-center text-gray-600 dark:text-gray-300 mb-16 max-w-2xl mx-auto">I'm constantly expanding my skills and knowledge. Here's what I'm currently working on.</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Update 1 -->
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow hover:shadow-md transition-shadow duration-300">
+                    <div class="w-12 h-12 bg-skyblue/10 text-skyblue rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Advanced Video Effects</h3>
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">Learning advanced After Effects techniques to create more dynamic video content.</p>
+                    <span class="text-sm text-skyblue">Currently Learning</span>
+                </div>
+                
+                <!-- Update 2 -->
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow hover:shadow-md transition-shadow duration-300">
+                    <div class="w-12 h-12 bg-skyblue/10 text-skyblue rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">YouTube Analytics</h3>
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">Deep diving into YouTube analytics to better understand audience behavior.</p>
+                    <span class="text-sm text-skyblue">Currently Learning</span>
+                </div>
+                
+                <!-- Update 3 -->
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow hover:shadow-md transition-shadow duration-300">
+                    <div class="w-12 h-12 bg-skyblue/10 text-skyblue rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Storytelling Techniques</h3>
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">Studying narrative structures to make scripts more engaging and memorable.</p>
+                    <span class="text-sm text-skyblue">Currently Learning</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-4">Get In <span class="gradient-text">Touch</span></h2>
+            <p class="text-center text-gray-600 dark:text-gray-300 mb-16 max-w-2xl mx-auto">Have a project in mind or want to discuss potential collaboration? I'd love to hear from you!</p>
+            
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2">
+                  <form action="https://formspree.io/f/meozzwzn" method="POST" class="space-y-6">
+    <div>
+        <label for="name" class="block text-sm font-medium mb-1">Your Name</label>
+        <input type="text" id="name" name="name" required
+            class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-skyblue focus:border-transparent bg-white dark:bg-gray-800 transition">
+    </div>
+    
+    <div>
+        <label for="email" class="block text-sm font-medium mb-1">Email Address</label>
+        <input type="email" id="email" name="email" required
+            class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-skyblue focus:border-transparent bg-white dark:bg-gray-800 transition">
+    </div>
+    
+    <div>
+        <label for="message" class="block text-sm font-medium mb-1">Your Message</label>
+        <textarea id="message" name="message" rows="5" required
+            class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-skyblue focus:border-transparent bg-white dark:bg-gray-800 transition"></textarea>
+    </div>
+    
+    <button type="submit"
+        class="w-full bg-skyblue hover:bg-blue-600 text-white font-bold py-3 px-6 rounded-lg transition transform hover:scale-105">
+        Send Message
+    </button>
+</form>
+
+                </div>
+                
+                <div class="md:w-1/2">
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg h-full">
+                        <h3 class="text-xl font-semibold mb-6">Contact Information</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-skyblue/10 text-skyblue rounded-full flex items-center justify-center mt-1">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-medium">Email</h4>
+                                    <p class="text-gray-600 dark:text-gray-300">dasanudasanudas64@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-skyblue/10 text-skyblue rounded-full flex items-center justify-center mt-1">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-medium">Location</h4>
+                                    <p class="text-gray-600 dark:text-gray-300">Kolkata, India</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-skyblue/10 text-skyblue rounded-full flex items-center justify-center mt-1">
+                                    <i class="fas fa-file-alt"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-medium">Resume</h4>
+                                    <a href="https://drive.google.com/file/d/1-BbHme6a7t5KeQ7Qux78j2cUuUrBIqXJ/view?usp=drive_link" class="text-skyblue hover:underline">Download Resume</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-12">
+                            <h4 class="font-medium mb-4"></h4>
+                            <div class="flex space-x-4">
+                            
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 dark:bg-gray-900 py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="#" class="text-2xl font-bold gradient-text">Sourav Sarkar</a>
+                    <p class="mt-2 text-gray-600 dark:text-gray-300">Young Digital Creator with Big Dreams</p>
+                </div>
+                
+                <div class="flex flex-col md:flex-row md:space-x-8 space-y-4 md:space-y-0">
+                    <a href="#home" class="hover:text-skyblue transition">Home</a>
+                    <a href="#about" class="hover:text-skyblue transition">About</a>
+                    <a href="#services" class="hover:text-skyblue transition">Services</a>
+                    <a href="#portfolio" class="hover:text-skyblue transition">Portfolio</a>
+                    <a href="#contact" class="hover:text-skyblue transition">Contact</a>
+                </div>
+            </div>
+
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Dark mode toggle
+        const themeToggle = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+        
+        themeToggle.addEventListener('click', () => {
+            html.classList.toggle('dark');
+            localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+        });
+        
+        // Check for saved theme preference
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            html.classList.add('dark');
+        } else {
+            html.classList.remove('dark');
+        }
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
